@@ -1,72 +1,133 @@
-# Projeto Sorriso de Natal
 
-| Nome completo do aluno | RGM |
-|---|---|
-| Kamilly Vitória Alves da Silva | 46919431 |
-| Emilly Rodrigues de Souza | 47508248 |
-|Franciele Souza | 47643323 |
-| Isabella Bonfim Reis | 48837423 |
-| Maria Eduarda Santos Guedes |  48216810 |
-| Millena Dias Santana | 47555041 |
-| Raquel Guimarães Pereira | 47813369 |
-| Julia Parra | 47566604 |
-| Yasmin Helena Marinho Pinda | 47740981 |
+<div align="center">
 
-## Sobre o projeto
+<img src="./in%C3%ADcio/img/logo.png" width="300" alt="Logo Sorriso de Natal">
 
-O Sorriso de Natal é um projeto acadêmico de desenvolvimento web que apresenta o site institucional de uma ONG fictícia dedicada à solidariedade e ao apadrinhamento de crianças durante o período natalino.
+# 🎄 Sorriso de Natal
+
+**Pequenos gestos, grandes sorrisos!**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+[![Acessar site](https://img.shields.io/badge/ACESSAR_SITE-00AD9F?style=for-the-badge&logo=netlify&logoColor=white)](https://sorrisodenatal.netlify.app)
+
+</div>
+
+---
+
+## 📖 Sobre o projeto
+
+O **Sorriso de Natal** é um projeto acadêmico de desenvolvimento Front-end que apresenta o site institucional de uma ONG fictícia dedicada à solidariedade e ao apadrinhamento de crianças durante o período natalino.
+
 A proposta é divulgar iniciativas sociais, incentivar a participação da comunidade e transmitir a importância de pequenos gestos de solidariedade.
 
-## Objetivo
+## 🎯 Objetivos
 
-Desenvolver um site institucional responsivo e interativo, aplicando conhecimentos de HTML5, CSS3 e JavaScript. O projeto busca apresentar a ONG de forma organizada, facilitar a navegação e incentivar o envolvimento da comunidade em ações solidárias.
+- Desenvolver um site institucional responsivo e interativo.
+- Aplicar conhecimentos de HTML, CSS e JavaScript.
+- Proporcionar uma experiência de navegação intuitiva.
+- Divulgar iniciativas e projetos sociais.
+- Desenvolver habilidades de trabalho em equipe.
 
-## Páginas do site
+## 💻 Tecnologias utilizadas
 
-Início (index.html): apresentação da ONG, sua causa e chamada para participação.
+| Tecnologia | Aplicação |
+|---|---|
+| HTML5 | Estruturação semântica das páginas |
+| CSS3 | Estilização, layout e responsividade |
+| JavaScript | Interatividade e validação de formulários |
+| GitHub | Versionamento de código |
+| Netlify | Hospedagem do site |
 
-Sobre (sobre.html): história, missão, objetivos e público atendido.
+## 📄 Páginas do site
 
-Projetos (projetos.html): apresentação das iniciativas sociais e formas de contribuição.
+| Página | Descrição |
+|---|---|
+| Início | Apresentação da ONG e sua causa |
+| Sobre | História, missão e objetivos |
+| Projetos | Iniciativas sociais e formas de contribuição |
+| Contato | Formulário e informações de contato |
 
-Contato (contato.html): formulário e informações para contato e participação.
+## ⚙️ Funcionalidades
 
-## Funcionalidades JavaScript
+- Layout responsivo.
+- Navegação entre páginas.
+- Validação de formulário com JavaScript.
+- Verificação do formato do e-mail.
+- Mensagens de erro e confirmação simulada.
+- Interatividade com elementos da interface.
 
-O projeto possui duas funcionalidades principais:
+## 👩‍💻 Minha contribuição
 
-Validação do formulário: verifica o preenchimento dos campos, o formato do e-mail e o tamanho das informações inseridas, apresentando mensagens de erro ou confirmação simulada.
+Minha principal responsabilidade foi o desenvolvimento da página **Sobre (`sobre.html`)**, dedicada à apresentação da história, missão e objetivos da ONG.
 
-Interação adicional: permite que o visitante interaja com um elemento da página, atualizando seu conteúdo ou sua visibilidade por meio de JavaScript.
+Durante o desenvolvimento, apliquei conhecimentos de:
 
-## Tecnologias utilizadas
+- Estruturação de páginas com HTML.
+- Estilização de interfaces com CSS.
+- Organização e apresentação de conteúdo.
+- Experiência do usuário.
+- Desenvolvimento colaborativo.
 
-HTML5: estruturação semântica das páginas.
+## 📂 Estrutura do projeto
 
-CSS3: identidade visual, organização dos elementos e responsividade.
+```text
+Projeto_ONG_Sorriso_de_Natal/
+│
+├── README.md
+└── início/
+    ├── index.html
+    ├── sobre.html
+    ├── projeto.html
+    ├── contato.html
+    ├── style.css
+    ├── projeto.js
+    ├── contato.js
+    └── img/
+```
 
-JavaScript: validação de formulário e interatividade.
+## 🚀 Como executar o projeto
 
-GitHub: armazenamento e versionamento do projeto.
+Clone o repositório:
 
-## Como executar o projeto
+```bash
+git clone https://github.com/MillenaSantana/Projeto_ONG_Sorriso_de_Natal.git
+```
 
-Baixe o repositório clicando em Code → Download ZIP.
+Abra a pasta no Visual Studio Code e execute o arquivo `início/index.html` no navegador ou utilizando a extensão Live Server.
 
-Extraia os arquivos no computador.
+## 🌐 Demonstração
 
-Abra a pasta do projeto no Visual Studio Code.
+Acesse o projeto online:
 
-Localize o arquivo index.html.
+🔗 [Sorriso de Natal](https://sorrisodenatal.netlify.app)
 
-Abra-o no navegador ou utilize a extensão Live Server.
+## 🤝 Equipe
 
-**Ou**, se preferir, acesse diretamente o site pelo link: [Acesse o site do projeto aqui](https://sorrisodenatal.netlify.app)
+Projeto desenvolvido em colaboração por:
 
-## Fontes e créditos
+- Kamilly Vitória Alves da Silva
+- Emilly Rodrigues de Souza
+- Franciele Souza
+- Isabella Bonfim Reis
+- Maria Eduarda Santos Guedes
+- Millena Dias Santana
+- Raquel Guimarães Pereira
+- Julia Parra
+- Yasmin Helena Marinho Pinda
 
-Imagens e elementos visuais: [Acessar imagens do projeto](./in%C3%ADcio/img/)
+## 🎓 Contexto acadêmico
 
-Projeto acadêmico desenvolvido para a disciplina de Fundamentos da Web e Desenvolvimento Front-end.
+Projeto desenvolvido durante a graduação em Ciência da Computação, na disciplina de Fundamentos da Web e Desenvolvimento Front-end.
 
-# 🎅 Sorriso de Natal — Pequenos gestos, grandes sorrisos!
+Este repositório é um fork do [projeto original](https://github.com/isab7fim/Projeto-ONG-Sorriso-de-Natal), preservando o histórico e os créditos da equipe.
+
+---
+
+<div align="center">
+
+**🎄 Pequenos gestos, grandes sorrisos! ❤️**
+
+</div>
